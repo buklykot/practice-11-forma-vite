@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FORMA — независимый мини-журнал об архитектуре, пространстве и городе.">
+  <meta name="keywords" content="архитектура, город, дизайн, бетон, модернизм">
+  <meta property="og:title" content="FORMA — архитектура рядом">
+  <meta property="og:description" content="Заметки о зданиях, городских пространствах и деталях.">
+  <meta name="twitter:card" content="summary">
+  <title>FORMA — архитектура рядом</title>
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="#top" aria-label="FORMA, на главную">FORMA<span>.</span></a>
+      <nav aria-label="Основное меню">
+        <a href="#articles">Журнал</a>
+        <a href="#about">О проекте</a>
+      </nav>
+      <span class="edition">Москва / 2026</span>
+    </div>
+  </header>
+  <main id="top" class="wrap">
+    <section class="hero" aria-labelledby="main-title">
+      <div class="hero-copy">
+        <p class="kicker">Независимый журнал об архитектуре</p>
+        <h1 id="main-title">Смотреть.<br>Замечать.<br>Понимать.</h1>
+        <p>О выразительности простых форм, материале и пространстве вокруг нас.</p>
+        <a class="primary" href="#articles">Читать журнал </a>
+      </div>
+      <figure class="hero-photo">
+        <img src="images/architecture.webp" width="1200" height="800" alt="Светлый бетонный фасад с ритмом вертикальных элементов">
+        <figcaption>01 / Свет, фактура и ритм. Иллюстрация проекта.</figcaption>
+      </figure>
+    </section>
+    <section id="articles" class="articles" aria-labelledby="articles-title">
+      <div class="section-head">
+        <h2 id="articles-title">Последние заметки</h2>
+        <div class="filters" role="group" aria-label="Фильтр заметок">
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">Все</button>
+          <button type="button" class="filter" data-filter="buildings" aria-pressed="false">Здания</button>
+          <button type="button" class="filter" data-filter="city" aria-pressed="false">Город</button>
+          <button type="button" class="filter" data-filter="detail" aria-pressed="false">Детали</button>
+        </div>
+      </div>
+      <div class="notes">
+        <article class="note" data-category="buildings">
+          <p class="note-meta">Здания / 5 мин</p>
+          <h3>Честность материала</h3>
+          <p>Почему открытый бетон может выглядеть мягко и человечно.</p>
+          <button class="read" type="button" data-note="concrete">Читать </button>
+        </article>
+        <article class="note" data-category="city">
+          <p class="note-meta">Город / 4 мин</p>
+          <h3>Пауза в городской ткани</h3>
+          <p>Дворы, переходы и пространства, где хочется остановиться.</p>
+          <button class="read" type="button" data-note="city">Читать </button>
+        </article>
+        <article class="note" data-category="detail">
+          <p class="note-meta">Детали / 3 мин</p>
+          <h3>Ритм фасада</h3>
+          <p>Как повторение окон и колонн меняет восприятие масштаба.</p>
+          <button class="read" type="button" data-note="rhythm">Читать </button>
+        </article>
+      </div>
+      <p id="filter-status" class="sr-only" aria-live="polite">Показаны все заметки</p>
+    </section>
+    <section id="about" class="about">
+      <img src="images/architecture.webp" width="1200" height="800" loading="lazy" alt="Архитектурная иллюстрация: фрагмент современного здания">
+      <div><h2>О журнале</h2><p>FORMA — учебный проект о внимательном взгляде на привычную среду. Здесь архитектура рассматривается не только как конструкция, но и как часть повседневного опыта.</p><p>Автор проекта — Мария Гришкевич.</p></div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>© FORMA, 2026</span><a href="#top">Вернуться наверх</a></footer>
+  <dialog id="note-dialog" aria-labelledby="note-title">
+    <div class="dialog-top"><p class="kicker">FORMA / Журнал</p><button type="button" id="close-note" aria-label="Закрыть заметку">×</button></div>
+    <h2 id="note-title">Заметка</h2>
+    <p id="note-text"></p>
+  </dialog>
+</body>
+</html>
